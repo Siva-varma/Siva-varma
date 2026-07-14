@@ -1,258 +1,100 @@
-<div align="center">
+<h1 align="center">Hi 👋, I'm Siva Varma</h1>
 
-# Hi 👋, I'm Siva Varma
+<h3 align="center">
+Full Stack Developer | MEAN Stack | Angular • React • Node.js • MongoDB • AWS
+</h3>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3500&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;MEAN+Stack+Developer;Building+Scalable+Web+Applications;AWS+Cloud+Enthusiast;Currently+Learning+NestJS;Always+Learning+Something+New" alt="Typing SVG" />
-
-<p>
-Passionate Full Stack Developer with <b>2+ years of experience</b> building modern web applications using the MEAN stack, cloud technologies, and scalable backend architectures.
+<p align="center">
+Building scalable web applications and continuously learning modern backend technologies.
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=Siva-varma&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
+---
 
-</div>
+## 👨‍💻 About Me
+
+- 💼 Full Stack Developer with **2+ years of experience**
+- 🌍 Based in **Hyderabad, India**
+- 🌱 Currently learning **NestJS**, **System Design**, and **Microservices**
+- ☁️ Hands-on experience with **AWS**, **Node.js**, and **MongoDB**
+- 🚀 Passionate about building scalable and maintainable web applications
+- 🤝 Open to **Full-Time**, **Remote**, **Hybrid**, and **Freelance** opportunities
 
 ---
 
-# 💫 About Me
-
-```javascript
-const siva = {
-    location: "Hyderabad, India 🇮🇳",
-    role: "Full Stack Developer",
-    experience: "2+ Years",
-    specialization: "MEAN Stack Development",
-
-    currentlyLearning: [
-        "NestJS",
-        "System Design",
-        "Microservices",
-        "Docker",
-        "AWS Architecture"
-    ],
-
-    passions: [
-        "Backend Development",
-        "Cloud Computing",
-        "Healthcare Technology",
-        "Clean Architecture",
-        "Problem Solving"
-    ],
-
-    openTo: [
-        "Full Time",
-        "Remote",
-        "Hybrid",
-        "Freelance"
-    ]
-}
-```
-
----
-
-# 🚀 Tech Stack
+## 🛠️ Tech Stack
 
 ### Frontend
 
-<p>
-
-<img src="https://skillicons.dev/icons?i=angular" />
-<img src="https://skillicons.dev/icons?i=react" />
-<img src="https://skillicons.dev/icons?i=javascript" />
-<img src="https://skillicons.dev/icons?i=typescript" />
-<img src="https://skillicons.dev/icons?i=html" />
-<img src="https://skillicons.dev/icons?i=css" />
-<img src="https://skillicons.dev/icons?i=tailwind" />
-<img src="https://skillicons.dev/icons?i=bootstrap" />
-
-</p>
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript)
+![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5)
+![CSS3](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3)
 
 ### Backend
 
-<p>
-
-<img src="https://skillicons.dev/icons?i=nodejs" />
-<img src="https://skillicons.dev/icons?i=express" />
-<img src="https://skillicons.dev/icons?i=nestjs" />
-
-</p>
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
+![Express.js](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs)
 
 ### Database
 
-<p>
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
 
-<img src="https://skillicons.dev/icons?i=mongodb" />
-<img src="https://skillicons.dev/icons?i=mysql" />
+### Cloud & Tools
 
-</p>
-
-### Cloud & DevOps
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=aws" />
-<img src="https://skillicons.dev/icons?i=docker" />
-<img src="https://skillicons.dev/icons?i=linux" />
-<img src="https://skillicons.dev/icons?i=nginx" />
-<img src="https://skillicons.dev/icons?i=git" />
-<img src="https://skillicons.dev/icons?i=github" />
-
-</p>
-
-### Tools
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=vscode" />
-<img src="https://skillicons.dev/icons?i=postman" />
-<img src="https://skillicons.dev/icons?i=figma" />
-<img src="https://skillicons.dev/icons?i=firebase" />
-
-</p>
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
 
 ---
 
-# 💼 Professional Experience
+## 💼 Experience
 
-### Full Stack Developer
+**Full Stack Developer** *(2+ Years)*
 
-📍 Hyderabad, India
+Working on enterprise healthcare applications involving:
 
-Working on production-grade healthcare applications with focus on:
-
-- Patient Management Systems
+- Patient Management
 - Appointment Scheduling
 - Electronic Medical Records (EMR)
 - REST APIs
-- Cloud Deployment
-- Modern UI Development
-- AWS Infrastructure
+- Authentication & Authorization
+- AWS Deployments
+- Modern Angular & React Applications
+
+> **Note:** Most production projects are maintained in private company repositories.
 
 ---
 
-# 🚀 Featured Work
-
-### 🏥 Healthcare Applications
-
-Developed healthcare solutions including patient management, appointment scheduling, reports, authentication, and cloud deployment.
-
-**Tech**
-
-Angular • Node.js • MongoDB • AWS • Express • Ionic
-
----
-
-### ☁️ AWS Deployments
-
-Experience deploying and maintaining applications using:
-
-- EC2
-- S3
-- CloudFront
-- Route53
-- ACM
-- Nginx
-
----
-
-### 🌐 Modern Web Applications
-
-Building responsive and scalable web applications with clean architecture and reusable components.
-
----
-
-# 🌱 Currently Learning
+## 🌱 Currently Learning
 
 - NestJS
-- Advanced Backend Development
 - System Design
 - Docker
-- Kubernetes
-- Redis
 - Microservices
-- CI/CD
+- Kubernetes
 
 ---
 
-# 🎯 Goals for 2026
+## 📫 Connect with Me
 
-- Become a Senior Full Stack Developer
-- Master Backend Architecture
-- Build Scalable Cloud Applications
-- Contribute to Open Source
-- Deepen expertise in AWS & DevOps
-- Learn AI Integration for Web Applications
+- 📧 **Email:** **sivavarma1999@gmail.com**
+- 💼 **LinkedIn:** https://www.linkedin.com/in/sivavarmad/
+- 💻 **GitHub:** https://github.com/Siva-varma
 
 ---
 
-# 🏆 Achievements
+## 💭 Quote
 
-- ✅ Built production healthcare software
-- ✅ Developed REST APIs using Node.js & Express
-- ✅ Worked with Angular & React
-- ✅ Deployed applications on AWS
-- ✅ Managed CloudFront, EC2 & Route53
-- ✅ Solved real-world infrastructure challenges
-- ✅ Passionate continuous learner
+> *"Code is not just about making things work — it's about building solutions that last."*
 
 ---
-
-# 📈 GitHub Activity
-
-> GitHub Stats services are occasionally unavailable. Once they're back online, you can add:
-
-```md
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Siva-varma&show_icons=true&theme=tokyonight)
-```
-
-```md
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Siva-varma&layout=compact&theme=tokyonight)
-```
-
----
-
-# 🐍 Contribution Snake
-
-Once configured with GitHub Actions:
-
-```md
-![Snake Animation](https://github.com/Siva-varma/Siva-varma/blob/output/github-contribution-grid-snake.svg)
-```
-
----
-
-# 📫 Connect With Me
 
 <p align="center">
-
-<a href="mailto:sivavarma1999@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/sivavarmad/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/Siva-varma">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
+Thanks for visiting my profile! ⭐
 </p>
-
----
-
-# 💡 Developer Philosophy
-
-> **"Great software is not just about writing code — it's about solving real problems with clean, scalable, and maintainable solutions."**
-
----
-
-<div align="center">
-
-### Thanks for visiting my profile! ⭐
-
-If you like my work, consider following me and exploring my repositories.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,100:9333EA&height=120&section=footer"/>
-
-</div>
