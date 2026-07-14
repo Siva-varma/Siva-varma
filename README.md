@@ -12,7 +12,7 @@ Building scalable web applications and continuously learning modern backend tech
 
 ## 👨‍💻 About Me
 
-- 💼 Full Stack Developer with **2+ years of experience**
+- 💼 Full Stack Developer with **1.5+ years of experience**
 - 🌍 Based in **Hyderabad, India**
 - 🌱 Currently learning **NestJS**, **System Design**, and **Microservices**
 - ☁️ Hands-on experience with **AWS**, **Node.js**, and **MongoDB**
@@ -25,31 +25,31 @@ Building scalable web applications and continuously learning modern backend tech
 
 ### Frontend
 
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript)
-![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3)
+![Angular](https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?logo=javascript)
+![HTML5](https://img.shields.io/badge/HTML-E34F26?logo=html5)
+![CSS3](https://img.shields.io/badge/CSS-1572B6?logo=css3)
 
 ### Backend
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
-![Express.js](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs)
+![Node.js](https://img.shields.io/badge/Node.js-181818?logo=node.js)
+![Express.js](https://img.shields.io/badge/Express-000000?logo=express)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs)
 
 ### Database
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
+![MongoDB](https://img.shields.io/badge/MongoDB-121212?logo=mongodb)
+![MySQL](https://img.shields.io/badge/MySQL-fff?logo=mysql)
 
 ### Cloud & Tools
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
+![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonaws)
+![Git](https://img.shields.io/badge/Git-888?logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github)
+![Linux](https://img.shields.io/badge/Linux-999999?logo=linux)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
 ---
 
